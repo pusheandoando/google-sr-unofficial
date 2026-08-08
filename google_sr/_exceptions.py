@@ -7,8 +7,10 @@
 class AudioLoadError(Exception):
     pass
 
+
 class RecognitionError(Exception):
     pass
+
 
 class NoResultsError(RecognitionError):
     pass

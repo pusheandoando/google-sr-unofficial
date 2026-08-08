@@ -1,7 +1,6 @@
 # google_sr/_audio.py
 import io
 import os
-
 import numpy as np
 import soundfile as sf
 from pydub import AudioSegment
@@ -32,6 +31,7 @@ def _from_soundfile(filepath):
 
     data = data.mean(axis=1)
     data = (data * 32767).clip(-32768, 32767).astype(np.int16)
+    
     return data, samplerate
 
 
@@ -43,6 +43,7 @@ def _from_pydub(filepath):
 
     samplerate = seg.frame_rate
     samples = np.array(seg.get_array_of_samples(), dtype=np.int16)
+    
     return samples, samplerate
 
 
@@ -65,4 +66,5 @@ def load_as_flac(filepath):
     buf = io.BytesIO()
     sf.write(buf, data, samplerate, format="FLAC", subtype="PCM_16")
     buf.seek(0)
+    
     return buf.read(), samplerate

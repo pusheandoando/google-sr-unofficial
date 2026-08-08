@@ -6,7 +6,7 @@ from google_sr._api import _DEFAULT_KEY, recognize
 
 
 
-def recognize_audio_file(filepath, language="en-US", pfilter=0, show_all=False, key=None, timeout=30, retries=3):
+def recognize_audio_file(filepath, language="en-US", pfilter=0, show_all=False, key=None, connect_timeout=4, read_timeout=7, retries=2):
     flac_data, sample_rate = load_as_flac(filepath)
     
     return recognize(
@@ -16,6 +16,7 @@ def recognize_audio_file(filepath, language="en-US", pfilter=0, show_all=False, 
         pfilter = pfilter,
         show_all = show_all,
         key = key or _DEFAULT_KEY,
-        timeout = timeout,
+        connect_timeout = connect_timeout,
+        read_timeout = read_timeout,
         retries = retries,
     )

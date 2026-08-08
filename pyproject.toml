@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "google-sr-unofficial"
+version = "1.0.1"
+description = "Unofficial Google Speech Recognition - no API key required."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "soundfile>=0.12.0",
+    "numpy>=1.21.0",
+    "pydub>=0.25.0",
+    "requests>=2.25.0",
+]
+license = "MIT"
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Multimedia :: Sound/Audio :: Speech",
+]
+
+[tool.setuptools.packages.find]
+include = ["google_sr*"]
+
+[[project.authors]]
+name = "Christian (@pusheandoando)"
+
+[project.urls]
+Homepage = "https://github.com/pusheandoando/google-sr-unofficial"
+
+[project.scripts]
+google_sr = "google_sr.__main__:main"

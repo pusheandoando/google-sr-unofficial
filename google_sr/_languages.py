@@ -130,5 +130,6 @@ SUPPORTED_LANGUAGES = {
     "zu-ZA": "Zulu (South Africa)",
 }
 
+
 def get_supported_languages():
     return dict(SUPPORTED_LANGUAGES)

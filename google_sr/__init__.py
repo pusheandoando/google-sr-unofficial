@@ -7,7 +7,7 @@ from google_sr._exceptions import AudioLoadError, NoResultsError, RecognitionErr
 
 
 
-__version__ = "1.0.0"
+__version__ = "1.0.1"
 __all__ = [
     "recognize_audio_file",
     "get_supported_languages",

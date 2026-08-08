@@ -7,7 +7,7 @@ Unofficial Google Speech Recognition library for Python. No API key required.
 
 ## Install
 ```bash
-pip3 install git+https://github.com/pusheandoando/google-sr-unofficial.git
+pip3 install --upgrade https://github.com/pusheandoando/google-sr-unofficial.git
 ```
 
 
